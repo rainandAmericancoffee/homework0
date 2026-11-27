@@ -1,0 +1,23 @@
+--cpu Cortex-M3
+"adc and watch\startup_stm32f103xb.o"
+"adc and watch\main.o"
+"adc and watch\stm32f1xx_it.o"
+"adc and watch\stm32f1xx_hal_msp.o"
+"adc and watch\stm32f1xx_hal_gpio_ex.o"
+"adc and watch\stm32f1xx_hal_adc.o"
+"adc and watch\stm32f1xx_hal_adc_ex.o"
+"adc and watch\stm32f1xx_hal.o"
+"adc and watch\stm32f1xx_hal_rcc.o"
+"adc and watch\stm32f1xx_hal_rcc_ex.o"
+"adc and watch\stm32f1xx_hal_gpio.o"
+"adc and watch\stm32f1xx_hal_dma.o"
+"adc and watch\stm32f1xx_hal_cortex.o"
+"adc and watch\stm32f1xx_hal_pwr.o"
+"adc and watch\stm32f1xx_hal_flash.o"
+"adc and watch\stm32f1xx_hal_flash_ex.o"
+"adc and watch\stm32f1xx_hal_exti.o"
+"adc and watch\system_stm32f1xx.o"
+--strict --scatter "ADC and watch\ADC and watch.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "ADC and watch.map" -o "ADC and watch\ADC and watch.axf"

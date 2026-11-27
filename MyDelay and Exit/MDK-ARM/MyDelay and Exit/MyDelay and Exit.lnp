@@ -1,0 +1,23 @@
+--cpu Cortex-M3
+"mydelay and exit\startup_stm32f103xb.o"
+"mydelay and exit\main.o"
+"mydelay and exit\stm32f1xx_it.o"
+"mydelay and exit\stm32f1xx_hal_msp.o"
+"mydelay and exit\stm32f1xx_hal_gpio_ex.o"
+"mydelay and exit\stm32f1xx_hal_tim.o"
+"mydelay and exit\stm32f1xx_hal_tim_ex.o"
+"mydelay and exit\stm32f1xx_hal.o"
+"mydelay and exit\stm32f1xx_hal_rcc.o"
+"mydelay and exit\stm32f1xx_hal_rcc_ex.o"
+"mydelay and exit\stm32f1xx_hal_gpio.o"
+"mydelay and exit\stm32f1xx_hal_dma.o"
+"mydelay and exit\stm32f1xx_hal_cortex.o"
+"mydelay and exit\stm32f1xx_hal_pwr.o"
+"mydelay and exit\stm32f1xx_hal_flash.o"
+"mydelay and exit\stm32f1xx_hal_flash_ex.o"
+"mydelay and exit\stm32f1xx_hal_exti.o"
+"mydelay and exit\system_stm32f1xx.o"
+--strict --scatter "MyDelay and Exit\MyDelay and Exit.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "MyDelay and Exit.map" -o "MyDelay and Exit\MyDelay and Exit.axf"
