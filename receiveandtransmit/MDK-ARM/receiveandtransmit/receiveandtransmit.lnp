@@ -1,0 +1,22 @@
+--cpu Cortex-M3
+"receiveandtransmit\startup_stm32f103xb.o"
+"receiveandtransmit\main.o"
+"receiveandtransmit\stm32f1xx_it.o"
+"receiveandtransmit\stm32f1xx_hal_msp.o"
+"receiveandtransmit\stm32f1xx_hal_gpio_ex.o"
+"receiveandtransmit\stm32f1xx_hal_uart.o"
+"receiveandtransmit\stm32f1xx_hal.o"
+"receiveandtransmit\stm32f1xx_hal_rcc.o"
+"receiveandtransmit\stm32f1xx_hal_rcc_ex.o"
+"receiveandtransmit\stm32f1xx_hal_gpio.o"
+"receiveandtransmit\stm32f1xx_hal_dma.o"
+"receiveandtransmit\stm32f1xx_hal_cortex.o"
+"receiveandtransmit\stm32f1xx_hal_pwr.o"
+"receiveandtransmit\stm32f1xx_hal_flash.o"
+"receiveandtransmit\stm32f1xx_hal_flash_ex.o"
+"receiveandtransmit\stm32f1xx_hal_exti.o"
+"receiveandtransmit\system_stm32f1xx.o"
+--strict --scatter "receiveandtransmit\receiveandtransmit.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "receiveandtransmit.map" -o receiveandtransmit\receiveandtransmit.axf
