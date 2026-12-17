@@ -1,0 +1,22 @@
+--cpu Cortex-M3
+"brx\startup_stm32f103xb.o"
+"brx\main.o"
+"brx\stm32f1xx_it.o"
+"brx\stm32f1xx_hal_msp.o"
+"brx\stm32f1xx_hal_gpio_ex.o"
+"brx\stm32f1xx_hal_can.o"
+"brx\stm32f1xx_hal.o"
+"brx\stm32f1xx_hal_rcc.o"
+"brx\stm32f1xx_hal_rcc_ex.o"
+"brx\stm32f1xx_hal_gpio.o"
+"brx\stm32f1xx_hal_dma.o"
+"brx\stm32f1xx_hal_cortex.o"
+"brx\stm32f1xx_hal_pwr.o"
+"brx\stm32f1xx_hal_flash.o"
+"brx\stm32f1xx_hal_flash_ex.o"
+"brx\stm32f1xx_hal_exti.o"
+"brx\system_stm32f1xx.o"
+--strict --scatter "BRX\BRX.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "BRX.map" -o BRX\BRX.axf

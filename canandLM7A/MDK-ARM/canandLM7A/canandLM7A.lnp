@@ -1,0 +1,24 @@
+--cpu Cortex-M3
+"canandlm7a\startup_stm32f103xb.o"
+"canandlm7a\main.o"
+"canandlm7a\stm32f1xx_it.o"
+"canandlm7a\stm32f1xx_hal_msp.o"
+"canandlm7a\stm32f1xx_hal_gpio_ex.o"
+"canandlm7a\stm32f1xx_hal_can.o"
+"canandlm7a\stm32f1xx_hal.o"
+"canandlm7a\stm32f1xx_hal_rcc.o"
+"canandlm7a\stm32f1xx_hal_rcc_ex.o"
+"canandlm7a\stm32f1xx_hal_gpio.o"
+"canandlm7a\stm32f1xx_hal_dma.o"
+"canandlm7a\stm32f1xx_hal_cortex.o"
+"canandlm7a\stm32f1xx_hal_pwr.o"
+"canandlm7a\stm32f1xx_hal_flash.o"
+"canandlm7a\stm32f1xx_hal_flash_ex.o"
+"canandlm7a\stm32f1xx_hal_exti.o"
+"canandlm7a\stm32f1xx_hal_i2c.o"
+"canandlm7a\stm32f1xx_hal_uart.o"
+"canandlm7a\system_stm32f1xx.o"
+--strict --scatter "canandLM7A\canandLM7A.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "canandLM7A.map" -o canandLM7A\canandLM7A.axf
